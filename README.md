@@ -15,13 +15,13 @@ A modern, fast, responsive, and aesthetically refined developer portfolio design
   - **MedLens 2.0**: Clinical Lab Information Intelligence & FHIR export ([Live Demo](https://medlens-ai-qm1g.vercel.app/)).
   - **SetuCheck**: Civic Welfare Pre-Submission Document Auditor ([Live Demo](https://setu-check.vercel.app/)).
   - **ReguLens AI**: Regulatory Compliance Reviewer — Smart India Hackathon Prototype ([Live Demo](https://regulens-vea7.vercel.app/)).
-  - **GitaMitra**: Multilingual 701-verse Sanskrit reader with AI inquiries.
+  - **GitaMitra**: Multilingual 701-verse Sanskrit reader with AI inquiries ([Live Demo](https://gitamitra.onrender.com/)).
   - **Resolv AI**: Civic Maintenance Platform with Teachable Machine & Gemini API.
   - **ISRO Space Exhibition**: Educational Space on Wheels portal ([Live Demo](https://isro-space-exhibition.vercel.app/)).
   - **AquaPredict**: Water quality prediction concept (GNITS–NRSC Hackathon 2026).
-  - **TravelTogether**: Full-stack MERN tour booking platform with Socket.io.
+  - **TravelTogether**: Full-stack MERN tour booking platform with Socket.io ([Live Demo](https://travel-together-b50e.onrender.com)).
   - **SandPhysics**: 60 FPS Rust & WebAssembly physics simulation.
-  - **Ironclad Fitness**: High-conversion responsive fitness portal.
+  - **Ironclad Fitness**: High-conversion responsive fitness portal ([Live Demo](https://ironclad.ccbp.tech/)).
 - **Verified Credentials**: Official resume snapshot, NxtWave Frontend Developer Internship experience, and 4 verified NxtWave certifications.
 - **Dynamic GitHub Explorer**: Live GitHub REST API integration fetching live repository data and stars with instantaneous offline fallbacks.
 - **Zero Heavy Dependencies**: Pure semantic HTML5, modern Tailwind CSS, and vanilla JavaScript ES6+.

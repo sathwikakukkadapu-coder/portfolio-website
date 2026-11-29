@@ -94,7 +94,7 @@ const PROJECTS_DATA = {
     shortDesc: "A digital Bhagavad Gita platform featuring 701 authentic verses with Sanskrit Devanagari, IAST transliteration, multilingual translations, and AI contextual explanations.",
     technologies: ["JavaScript", "React / Node", "Multilingual Corpus (701 Verses)", "REST APIs"],
     githubUrl: "https://github.com/sathwikakukkadapu-coder/GitaMitra",
-    demoUrl: null,
+    demoUrl: "https://gitamitra.onrender.com/",
     problemStatement: "Traditional philosophical literature often feels inaccessible to modern learners without word-by-word grammatical breakdowns, pronunciation guides, and interactive contextual explanations.",
     solution: "Designed a clean reading portal organizing 701 verses with Sanskrit text, IAST transliteration, English/Hindi/Telugu translations, word-by-word glosses, and an 'Ask Krishna' contextual assistant.",
     keyFeatures: [
@@ -175,7 +175,7 @@ const PROJECTS_DATA = {
     shortDesc: "End-to-end travel discovery and tour booking web application with dynamic itineraries, reviews, and secure user authentication.",
     technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs"],
     githubUrl: "https://github.com/sathwikakukkadapu-coder/Travel_Together",
-    demoUrl: "https://travel-together-alpha.vercel.app",
+    demoUrl: "https://travel-together-b50e.onrender.com",
     problemStatement: "Travelers often encounter booking platforms that lack transparent itinerary breakdowns and collaborative trip planning features.",
     solution: "Built a full-stack MERN application offering searchable tour packages, interactive booking flows, dynamic price calculations, and customer reviews.",
     keyFeatures: [
@@ -215,7 +215,7 @@ const PROJECTS_DATA = {
     shortDesc: "A modern, highly responsive fitness and gym website featuring interactive membership calculators, trainer showcases, and class schedules.",
     technologies: ["HTML5", "CSS3", "Bootstrap 5", "JavaScript"],
     githubUrl: "https://github.com/sathwikakukkadapu-coder/Ironclad-staticwebsite",
-    demoUrl: null,
+    demoUrl: "https://ironclad.ccbp.tech/",
     problemStatement: "Fitness centers need high-converting, mobile-friendly landing pages that clearly communicate class schedules, pricing tiers, and membership benefits.",
     solution: "Crafted a clean, mobile-first responsive website with engaging layout grids, CSS transitions, interactive contact forms, and structured training programs.",
     keyFeatures: [
@@ -263,7 +263,7 @@ const FALLBACK_REPOS = [
     language: "JavaScript",
     description: "Digital Bhagavad Gita platform with 701 authentic verses, Sanskrit IAST transliteration, and AI explanations.",
     html_url: "https://github.com/sathwikakukkadapu-coder/GitaMitra",
-    homepage: null
+    homepage: "https://gitamitra.onrender.com/"
   },
   {
     name: "sandphysics",
@@ -277,14 +277,14 @@ const FALLBACK_REPOS = [
     language: "JavaScript",
     description: "Full-stack travel discovery and tour booking platform with user authentication and MongoDB.",
     html_url: "https://github.com/sathwikakukkadapu-coder/Travel_Together",
-    homepage: "https://travel-together-alpha.vercel.app"
+    homepage: "https://travel-together-b50e.onrender.com"
   },
   {
     name: "Ironclad-staticwebsite",
     language: "CSS",
     description: "Modern and responsive fitness & gym website built with HTML5, CSS3, Bootstrap, and JavaScript.",
     html_url: "https://github.com/sathwikakukkadapu-coder/Ironclad-staticwebsite",
-    homepage: null
+    homepage: "https://ironclad.ccbp.tech/"
   },
   {
     name: "maze_game",
